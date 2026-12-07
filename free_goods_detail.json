@@ -1,5 +1,14 @@
 {
-  "total_count": 0,
-  "free_list": [],
-  "update_time": "2026-11-30 16:08:39"
+  "total_count": 2,
+  "free_list": [
+    [
+      "《战舰世界》—入门包：石锤号",
+      "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_230_150_20850"
+    ],
+    [
+      "Edge of Memories - Legacy Costume Pack",
+      "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_230_150_154852"
+    ]
+  ],
+  "update_time": "2026-12-07 16:14:27"
 }
